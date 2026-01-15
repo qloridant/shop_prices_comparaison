@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop Prices Comparison</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container mt-4">
+    <h1 class="mb-3">Shop Price Comparison (Client-side)</h1>
+
+    <div id="search-section" class="mb-4">
+      <div class="form-row">
+        <div class="col">
+          <input id="search-query" class="form-control" placeholder="Search for supermarkets (e.g. supermarket near Paris)">
+        </div>
+        <div class="col-auto">
+          <button id="search-btn" class="btn btn-primary">Search</button>
+        </div>
+      </div>
+
+      <div id="search-results" class="mt-3 row"></div>
+    </div>
+
+    <div id="selected-shops" class="mb-4"></div>
+
+    <div id="compare-controls" class="mb-4" style="display:none;">
+      <button id="compare-btn" class="btn btn-success">Compare Selected Shops</button>
+    </div>
+
+    <div id="output" class="mt-4"></div>
+
+    <div id="status" class="mt-2 text-muted small"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
